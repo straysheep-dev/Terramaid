@@ -1,6 +1,6 @@
 module github.com/RoseSecurity/terramaid
 
-go 1.23
+go 1.25.0
 
 require (
 	github.com/awalterschulze/gographviz v2.0.3+incompatible
@@ -10,7 +10,7 @@ require (
 	github.com/hashicorp/terraform-exec v0.21.0
 	github.com/mattn/go-colorable v0.1.13
 	github.com/spf13/cobra v1.8.1
-	golang.org/x/text v0.20.0
+	golang.org/x/text v0.39.0
 )
 
 require (
